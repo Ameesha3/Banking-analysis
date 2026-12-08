@@ -1,5 +1,3 @@
-# Banking-analysis
-End-to-end Banking Analytics project using Python, MySQL, and Power BI to analyze banking portfolios, customer demographics, loans, deposits, loyalty segments, and financial behavior. Includes exploratory data analysis, SQL business analysis, interactive dashboards, and actionable business insights.
 
 
 # Banking Analytics | Python, MySQL & Power BI
@@ -205,7 +203,7 @@ Banking-project-End-to-End/
 │   ├── Banking Dashboard.pbix
 │   └── Banking Dashboard 2nd.pbix
 │
-├── Images/
+├── Dashboard Visuals/
 │   ├── Home Page.png
 │   ├── Home page 2.png
 │   ├── Home page3.png
@@ -226,8 +224,8 @@ Banking-project-End-to-End/
 
 ## Detailed Documentation
 
-- [Business Insights Report](docs/business_insights.md)
-- [SQL Analysis Documentation](docs/sql_analysis_documentation.md)
+- [Business Insights Report](https://github.com/Ameesha3/Banking-analysis/blob/main/business%20insights.md)
+- [SQL Analysis Documentation](https://github.com/Ameesha3/Banking-analysis/blob/main/sql%20analysis.md)
 
 ## Data Quality and Limitations
 
